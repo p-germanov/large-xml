@@ -78,10 +78,10 @@ async function generateLargeXML(filePath, userCount) {
 
 const filePath = 'test-files/large-xml';
 
-// 400 mil users (400 000 000) ~23.5 GB unzipped and ~1.2 GB zipped. 
+// 200 mil users (200 000 000) ~23.5 GB unzipped and ~1.2 GB zipped. 
 // Takes about 5.5 min to generate and zip, but shouldn't load the memory usage due to streaming and backpressure handling.
 // For the love of your computer, make sure you have enough disk space before generating. I almost bricked mine.
-const userCount = 10000000 * 2 * 20;
+const userCount = 1000000 * 200;
 
 // Start timing
 const startTime = performance.now();
